@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+dist-ssr/
+Backend/public/build/
+Backend/public/hot
+Backend/public/storage
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+auth.json
+
+# Logs and caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+Backend/storage/*.key
+Backend/storage/pail/
+Backend/.phpunit.cache/
+Backend/.phpunit.result.cache
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+.codex/
+.agents/
+
+# Local archives
+*.zip
+
+# Nested repository metadata backups
+.git-backup/
